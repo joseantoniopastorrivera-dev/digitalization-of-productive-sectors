@@ -1,65 +1,98 @@
-# Digitalización aplicada a los sectores productivos
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Digitalization: DIGI, 2nd year of DAM, applied to productive sectors" width="100%">
+</p>
 
-Apuntes, actividades y resúmenes del módulo **Digitalización aplicada a los sectores productivos** (DIGI), 2º DAM, curso 2026-27, IES Isidra de Guzmán. La estructura sigue la del aula virtual del módulo (EducaMadrid).
+<p align="center"><b>Notes, activities and summaries for Digitalization Applied to Productive Sectors (DIGI).</b></p>
 
-**Objetivos generales del módulo:**
-- Comprender el impacto de la transformación digital en los distintos sectores productivos.
-- Manejar herramientas digitales básicas aplicadas a la gestión, la comunicación y la producción.
-- Garantizar un uso seguro, responsable y ético de las tecnologías de la información.
-- Incorporar la digitalización como recurso para la empleabilidad y la innovación.
+2nd year of DAM, 2026-27, IES Isidra de Guzmán. The structure mirrors the module's virtual classroom (EducaMadrid).
 
-> Los capítulos del libro de **Ediciones Paraninfo** (UT02 y UT03) tienen copyright: están en el `.gitignore` y solo existen en la copia local del repo. Aparecen marcados con 🔒.
+| Module goal | Focus |
+| --- | --- |
+| Impact | Understand how digital transformation changes each productive sector |
+| Tools | Use basic digital tools for management, communication and production |
+| Responsibility | Use information technology safely, responsibly and ethically |
+| Opportunity | Treat digitalization as a resource for employability and innovation |
 
-## UT01. Digitalización de los sectores productivos
+> The Ediciones Paraninfo chapters (UT02 and UT03) are copyrighted. They are listed in `.gitignore`, exist only in the local copy and are marked "local only" below.
 
-**RA1.** Analiza el concepto de digitalización y su repercusión en los sectores productivos teniendo en cuenta la actividad de la empresa e identificando entornos IT (Information Technology) y OT (Operation Technology) característicos.
+---
 
-Criterios: a) concepto de digitalización · b) tecnología digital y organización de la empresa · c) diferencias y similitudes entre IT y OT · d) departamentos típicos que forman entornos IT · e) tecnologías típicas de la digitalización en planta y en negocio · f) importancia de conectar IT y OT · g) ventajas de digitalizar una empresa industrial de extremo a extremo.
+## UT01. Digitalization of productive sectors
 
-| Material | Archivo o enlace |
-|---|---|
-| Presentación de la unidad | [`ut1-digitalizacion-de-los-sectores-productivos.pptx`](ut01-digitalizacion-de-los-sectores-productivos/ut1-digitalizacion-de-los-sectores-productivos.pptx) |
-| Resumen de la unidad | [`resumen-ut1-digitalizacion.odt`](ut01-digitalizacion-de-los-sectores-productivos/resumen-ut1-digitalizacion.odt) |
-| Introducción (vídeo) | [Digitalización y entornos IT/OT](https://www.youtube.com/watch?v=iwyUYwgzAn8) (TuProfeDeFP) |
-| Ejemplo 1: agricultura (vídeo) | [Reportaje sobre bynse en *Cámara Abierta 2.0*, RTVE](https://www.youtube.com/watch?v=D6Cz2ejGb34) |
-| Ejemplo 2: Netflix y Blockbuster, LEGO (vídeo) | [Transformación digital: un proceso de seducción](https://www.youtube.com/watch?v=NMonxMKDUzs) (TEDx, Daniel Sánchez Reina) |
+**Learning outcome 1.** Analyses the concept of digitalization and its impact on productive sectors, taking the company's activity into account and identifying typical IT (Information Technology) and OT (Operation Technology) environments.
 
-**Actividad: identificación de ejemplos de digitalización y transformación digital** ([`actividad-identificacion-ejemplos-digitalizacion/`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/)). Cada pareja analiza la informatización y la transformación digital de la empresa de sus prácticas (FFE) y de un sector asignado.
+<details>
+<summary><b>Assessment criteria</b></summary>
 
-- [`entrega-grupo-6-contesta-mutua-madrilena.txt`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/entrega-grupo-6-contesta-mutua-madrilena.txt): respuesta del grupo 6 sobre Contesta (call center de Mutua Madrileña).
-- [`informe-infraestructura-contesta.docx`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/informe-infraestructura-contesta.docx): informe ampliado de las herramientas digitales de Contesta.
-- [`ejemplos-aula-virtual.pdf`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/ejemplos-aula-virtual.pdf): tabla de ejemplos compartida en el aula virtual.
+a) the concept of digitalization; b) digital technology and company organisation; c) differences and similarities between IT and OT; d) departments that typically form IT environments; e) typical digitalization technologies on the plant floor and in the business; f) why IT and OT must connect; g) the benefits of digitalizing an industrial company end to end.
 
-## UT02. Tecnologías habilitadoras de digitalización (THD)
+</details>
 
-| Material | Archivo |
-|---|---|
-| 🔒 Unidad 2. Caracterización de las tecnologías habilitadoras (Paraninfo) | `ut2-caracterizacion-de-las-tecnologias-habilitadoras.pdf` (solo local) |
-| Resumen de la unidad | [`resumen-thd-unidad-2.docx`](ut02-tecnologias-habilitadoras-de-digitalizacion/resumen-thd-unidad-2.docx) |
-| Contraseñas: tiempo para romperlas por fuerza bruta (2026) | [`tiempo-romper-contrasenas-fuerza-bruta-2026.jpg`](ut02-tecnologias-habilitadoras-de-digitalizacion/tiempo-romper-contrasenas-fuerza-bruta-2026.jpg) |
+| Material | File or link |
+| --- | --- |
+| Unit slides | [`ut1-digitalizacion-de-los-sectores-productivos.pptx`](ut01-digitalizacion-de-los-sectores-productivos/ut1-digitalizacion-de-los-sectores-productivos.pptx) |
+| Unit summary | [`resumen-ut1-digitalizacion.odt`](ut01-digitalizacion-de-los-sectores-productivos/resumen-ut1-digitalizacion.odt) |
+| Introduction (video) | [Digitalization and IT/OT environments](https://www.youtube.com/watch?v=iwyUYwgzAn8) (TuProfeDeFP) |
+| Example 1: agriculture (video) | [Report on bynse in *Cámara Abierta 2.0*, RTVE](https://www.youtube.com/watch?v=D6Cz2ejGb34) |
+| Example 2: Netflix and Blockbuster, LEGO (video) | [Digital transformation: a process of seduction](https://www.youtube.com/watch?v=NMonxMKDUzs) (TEDx, Daniel Sánchez Reina) |
 
-**Actividad de aplicación: las THD transforman las empresas** ([`actividad-thd-20-minutos/`](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/)). En grupos, elegir dos THD para una situación empresarial, explicar cómo se aplicarían, qué mejoras y qué sostenibilidad aportan y qué nuevo servicio permiten, y exponerlo en 2 minutos.
+**Activity: spotting digitalization and digital transformation** ([`actividad-identificacion-ejemplos-digitalizacion/`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/)). Each pair analyses how its work-placement (FFE) company and an assigned sector have computerised and transformed.
 
-- [`enunciado.docx`](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/enunciado.docx)
-- Ejemplo resuelto del profesorado (hotel): [`ejemplo-resuelto-hotel.docx`](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/ejemplo-resuelto-hotel.docx) y su [presentación](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/ejemplo-resuelto-hotel-presentacion.pptx).
+| File | Contents |
+| --- | --- |
+| [`entrega-grupo-6-contesta-mutua-madrilena.txt`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/entrega-grupo-6-contesta-mutua-madrilena.txt) | Group 6's answer on Contesta, the Mutua Madrileña call centre |
+| [`informe-infraestructura-contesta.docx`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/informe-infraestructura-contesta.docx) | Extended report on Contesta's digital tools |
+| [`ejemplos-aula-virtual.pdf`](ut01-digitalizacion-de-los-sectores-productivos/actividad-identificacion-ejemplos-digitalizacion/ejemplos-aula-virtual.pdf) | Table of examples shared in the virtual classroom |
 
-Un trabajo individual e independiente por sector, cada uno con su empresa, su transparencia y su guion de 2 minutos:
+---
 
-| Sector | Empresa | THD | Trabajo |
-|---|---|---|---|
-| Industria | Mecanizados Henares | IoT + gemelo digital | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-industria_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-industria_JoseAntonio_PastorRivera.pdf) · [texto](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/industria.md) |
-| Comercio | La Zancada | Big Data + IA | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-comercio_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-comercio_JoseAntonio_PastorRivera.pdf) · [texto](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/comercio.md) |
-| Agricultura | Finca El Soto | IoT + Big Data | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-agricultura_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-agricultura_JoseAntonio_PastorRivera.pdf) · [texto](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/agricultura.md) |
-| Sanidad | Hospital del Henares | IA + nube | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-sanidad_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-sanidad_JoseAntonio_PastorRivera.pdf) · [texto](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/sanidad.md) |
-| Transporte | Reparto Complutense | IoT + IA | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte_JoseAntonio_PastorRivera.pdf) · [texto](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/transporte.md)<br>Con notas para exponer: [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte-con-notas-para-exponer_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte-con-notas-para-exponer_JoseAntonio_PastorRivera.pdf) · [texto](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/transporte-con-notas-para-exponer.md)<br>Diapositiva para exponer: [PowerPoint](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/presentacion-thd-transporte_JoseAntonio_PastorRivera.pptx) |
+## UT02. Enabling digitalization technologies (THD)
 
-## UT03. Sistemas en la nube
+| Material | File |
+| --- | --- |
+| Unit 2. Characterising enabling technologies (Paraninfo) | `ut2-caracterizacion-de-las-tecnologias-habilitadoras.pdf` (local only) |
+| Unit summary | [`resumen-thd-unidad-2.docx`](ut02-tecnologias-habilitadoras-de-digitalizacion/resumen-thd-unidad-2.docx) |
+| Passwords: brute-force cracking times (2026) | [`tiempo-romper-contrasenas-fuerza-bruta-2026.jpg`](ut02-tecnologias-habilitadoras-de-digitalizacion/tiempo-romper-contrasenas-fuerza-bruta-2026.jpg) |
 
-**RA3.** Identifica sistemas basados en cloud/nube y su influencia en el desarrollo de los sistemas digitales.
+**Applied activity: enabling technologies transform companies** ([`actividad-thd-20-minutos/`](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/)). In groups, pick two enabling technologies for a business scenario, explain how they apply, what improvement and sustainability they bring and what new service they enable, and present it in 2 minutes. The [brief](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/enunciado.docx) comes with the teachers' solved example for a hotel: [document](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/ejemplo-resuelto-hotel.docx) and [slides](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/ejemplo-resuelto-hotel-presentacion.pptx).
 
-Criterios: a) niveles de la nube · b) funciones principales de la nube (procesamiento de datos, intercambio de información, ejecución de aplicaciones…) · c) *edge computing* y su relación con la nube · d) *fog* y *mist* y sus zonas de aplicación · e) ventajas de la nube en los sistemas conectados.
+<details>
+<summary><b>One independent piece of work per sector</b></summary>
 
-| Material | Archivo |
-|---|---|
-| RA3: objetivos y criterios (captura) | [`ra3-objetivos-y-criterios.png`](ut03-sistemas-en-la-nube/ra3-objetivos-y-criterios.png) |
-| 🔒 Unidad 3. Cloud computing y sistemas conectados (Paraninfo) | `ut3-cloud-computing-y-sistemas-conectados.pdf` (solo local) |
+Each sector has its own company, slide and 2-minute script.
+
+| Sector | Company | Technologies | Work |
+| --- | --- | --- | --- |
+| Industry | Mecanizados Henares | IoT + digital twin | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-industria_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-industria_JoseAntonio_PastorRivera.pdf) · [text](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/industria.md) |
+| Retail | La Zancada | Big Data + AI | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-comercio_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-comercio_JoseAntonio_PastorRivera.pdf) · [text](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/comercio.md) |
+| Agriculture | Finca El Soto | IoT + Big Data | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-agricultura_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-agricultura_JoseAntonio_PastorRivera.pdf) · [text](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/agricultura.md) |
+| Healthcare | Hospital del Henares | AI + cloud | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-sanidad_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-sanidad_JoseAntonio_PastorRivera.pdf) · [text](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/sanidad.md) |
+| Transport | Reparto Complutense | IoT + AI | [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte_JoseAntonio_PastorRivera.pdf) · [text](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/transporte.md)<br>With speaker notes: [Word](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte-con-notas-para-exponer_JoseAntonio_PastorRivera.docx) · [PDF](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/actividad-aplicacion-thd-transporte-con-notas-para-exponer_JoseAntonio_PastorRivera.pdf) · [text](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/fuentes-md/transporte-con-notas-para-exponer.md)<br>Presentation slide: [PowerPoint](ut02-tecnologias-habilitadoras-de-digitalizacion/actividad-thd-20-minutos/presentacion-thd-transporte_JoseAntonio_PastorRivera.pptx) |
+
+</details>
+
+---
+
+## UT03. Cloud systems
+
+**Learning outcome 3.** Identifies cloud-based systems and their influence on the development of digital systems.
+
+<details>
+<summary><b>Assessment criteria</b></summary>
+
+a) cloud levels; b) the main functions of the cloud (data processing, information exchange, running applications and more); c) edge computing and its relation to the cloud; d) fog and mist and where they apply; e) the benefits of the cloud for connected systems.
+
+</details>
+
+| Material | File |
+| --- | --- |
+| Learning outcome 3: goals and criteria (screenshot) | [`ra3-objetivos-y-criterios.png`](ut03-sistemas-en-la-nube/ra3-objetivos-y-criterios.png) |
+| Unit 3. Cloud computing and connected systems (Paraninfo) | `ut3-cloud-computing-y-sistemas-conectados.pdf` (local only) |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
