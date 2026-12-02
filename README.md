@@ -13,7 +13,7 @@
 | Responsibility | Use information technology safely, responsibly and ethically |
 | Opportunity | Treat digitalization as a resource for employability and innovation |
 
-> The Ediciones Paraninfo chapters (UT02 and UT03) are copyrighted. They are listed in `.gitignore`, exist only in the local copy and are marked "local only" below.
+> The Ediciones Paraninfo chapters and slides (UT02, UT03 and UT04) are copyrighted. They are listed in `.gitignore`, exist only in the local copy and are marked "local only" below.
 
 ---
 
@@ -88,6 +88,21 @@ a) cloud levels; b) the main functions of the cloud (data processing, informatio
 | --- | --- |
 | Learning outcome 3: goals and criteria (screenshot) | [`ra3-objetivos-y-criterios.png`](ut03-sistemas-en-la-nube/ra3-objetivos-y-criterios.png) |
 | Unit 3. Cloud computing and connected systems (Paraninfo) | `ut3-cloud-computing-y-sistemas-conectados.pdf` (local only) |
+| Replication delays and processing architectures (edge, fog and mist) | [`retardos-replicacion-y-arquitecturas-de-procesamiento-nube.docx`](ut03-sistemas-en-la-nube/retardos-replicacion-y-arquitecturas-de-procesamiento-nube.docx) |
+
+---
+
+## UT04. Applying artificial intelligence
+
+| Material | File |
+| --- | --- |
+| Unit 4. Applying artificial intelligence (Paraninfo slides) | `ut4-aplicacion-de-la-inteligencia-artificial.pdf` (local only) |
+| Unit notes (study guide) | [`apuntes-ia-2dam-revisados.docx`](ut04-aplicacion-de-la-inteligencia-artificial/apuntes-ia-2dam-revisados.docx) |
+
+**Flipped classroom: individual task** ([`clase-inversa/`](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/)). Deadline: Friday 11 December 2026, 23:59. Watch the slides and read the notes, write a summary of one page at most, note at least three questions and answer them with an AI (handing in the prompt), and point out what needs more depth in class.
+
+- [Brief (virtual classroom screenshot)](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/enunciado-aula-virtual.png)
+- Submission: [PDF](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/clase-inversa-ut4-ia_JoseAntonio_PastorRivera.pdf) · [text](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/clase-inversa-ut4-ia_JoseAntonio_PastorRivera.md)
 
 ---
 
