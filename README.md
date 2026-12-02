@@ -88,6 +88,7 @@ a) cloud levels; b) the main functions of the cloud (data processing, informatio
 | --- | --- |
 | Learning outcome 3: goals and criteria (screenshot) | [`ra3-objetivos-y-criterios.png`](ut03-sistemas-en-la-nube/ra3-objetivos-y-criterios.png) |
 | Unit 3. Cloud computing and connected systems (Paraninfo) | `ut3-cloud-computing-y-sistemas-conectados.pdf` (local only) |
+| Replication delays and processing architectures (edge, fog and mist) | [`retardos-replicacion-y-arquitecturas-de-procesamiento-nube.docx`](ut03-sistemas-en-la-nube/retardos-replicacion-y-arquitecturas-de-procesamiento-nube.docx) |
 
 ---
 
