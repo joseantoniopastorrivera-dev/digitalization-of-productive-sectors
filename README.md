@@ -103,6 +103,7 @@ a) cloud levels; b) the main functions of the cloud (data processing, informatio
 
 - [Brief (virtual classroom screenshot)](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/enunciado-aula-virtual.png)
 - Submission: [PDF](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/clase-inversa-ut4-ia_JoseAntonio_PastorRivera.pdf) · [text](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/clase-inversa-ut4-ia_JoseAntonio_PastorRivera.md)
+- Status: prepared, not yet submitted to the virtual classroom (deadline Friday 11 December 2026, 23:59).
 
 ---
 
