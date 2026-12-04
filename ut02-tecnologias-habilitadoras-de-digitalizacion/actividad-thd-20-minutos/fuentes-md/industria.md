@@ -13,7 +13,7 @@ Lo primero que se me ocurrió fue la robótica colaborativa, porque es lo que to
 **Internet de las cosas (IoT)** y **gemelo digital**. Van juntas: la primera recoge los datos y la segunda les saca partido.
 
 | Qué pondría | Qué mide o hace | Para qué sirve |
-|---|---|---|
+| --- | --- | --- |
 | Sensores de vibración y temperatura en cada máquina | El estado del husillo y de los rodamientos | Ver que algo se está desgastando antes de que se rompa |
 | Contador de piezas y medición a la salida | Cuántas piezas salen y cuántas se rechazan | Saber en qué máquina y en qué turno aparecen los defectos |
 | Gemelo digital de la línea | Una copia virtual que se alimenta de esos datos | Probar un cambio en el ordenador antes de tocar la línea real |

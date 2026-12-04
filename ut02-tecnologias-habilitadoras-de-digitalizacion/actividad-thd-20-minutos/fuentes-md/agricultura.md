@@ -13,7 +13,7 @@ He elegido **IoT** y **Big Data**. En clase vimos el vídeo de bynse, que hace a
 ## Antes y después
 
 | | Ahora | Con IoT y Big Data |
-|---|---|---|
+| --- | --- | --- |
 | Cuándo se riega | Por calendario | Cuando el suelo lo pide |
 | Cuánto se riega | Lo mismo en toda la finca | Cada sector lo suyo |
 | Si va a llover | Se riega igual | Se espera a ver cuánto cae |
