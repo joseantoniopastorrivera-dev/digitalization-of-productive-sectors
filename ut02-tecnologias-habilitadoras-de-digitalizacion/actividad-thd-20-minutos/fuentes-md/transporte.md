@@ -29,7 +29,7 @@ Con los datos del motor, la IA también aprende a ver cuándo una furgoneta va a
 ## Qué se consigue
 
 | Problema | Qué cambia |
-|---|---|
+| --- | --- |
 | Rutas hechas a mano | Rutas calculadas, con menos kilómetros para las mismas entregas |
 | Entregas fallidas | El cliente elige la franja, así que casi siempre hay alguien |
 | Averías en ruta | El taller se programa antes de que falle |

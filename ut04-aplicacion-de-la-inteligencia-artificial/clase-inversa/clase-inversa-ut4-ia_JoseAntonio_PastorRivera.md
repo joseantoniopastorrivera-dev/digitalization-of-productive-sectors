@@ -4,6 +4,7 @@ subtitle: "Digitalización aplicada a los sectores productivos · 2º DAM · IES
 author: "José Antonio Pastor Rivera"
 date: "Diciembre de 2026"
 ---
+<!-- markdownlint-disable-file MD025 -->
 
 # 1. Resumen de la unidad
 
