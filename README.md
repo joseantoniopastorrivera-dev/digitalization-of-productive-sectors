@@ -17,6 +17,26 @@
 
 ---
 
+## Getting started
+
+```bash
+git clone https://github.com/joseantoniopastorrivera-dev/digitalization-of-productive-sectors.git
+cd digitalization-of-productive-sectors
+npx markdownlint-cli2 "**/*.md"
+```
+
+The repo holds documents only. The `Markdown lint` workflow runs the same markdownlint check on every pull request and on every push to `main`.
+
+| Unit | Folder | Key idea |
+| --- | --- | --- |
+| UT01 | [`ut01-digitalizacion-de-los-sectores-productivos/`](ut01-digitalizacion-de-los-sectores-productivos/) | Digitalization connects IT and OT across the whole company |
+| UT02 | [`ut02-tecnologias-habilitadoras-de-digitalizacion/`](ut02-tecnologias-habilitadoras-de-digitalizacion/) | Enabling technologies combine to create new services |
+| UT03 | [`ut03-sistemas-en-la-nube/`](ut03-sistemas-en-la-nube/) | Edge, fog and mist bring cloud processing closer to the data |
+| UT04 | [`ut04-aplicacion-de-la-inteligencia-artificial/`](ut04-aplicacion-de-la-inteligencia-artificial/) | AI is a cross-cutting technology bound by regulation and ethics |
+| Exam | [`repaso-examen-teoria-ut2-y-ut3.pdf`](repaso-examen-teoria-ut2-y-ut3.pdf) | Theory review for the UT02 and UT03 exam |
+
+---
+
 ## UT01. Digitalization of productive sectors
 
 **Learning outcome 1.** Analyses the concept of digitalization and its impact on productive sectors, taking the company's activity into account and identifying typical IT (Information Technology) and OT (Operation Technology) environments.
@@ -103,7 +123,14 @@ a) cloud levels; b) the main functions of the cloud (data processing, informatio
 
 - [Brief (virtual classroom screenshot)](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/enunciado-aula-virtual.png)
 - Submission: [PDF](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/clase-inversa-ut4-ia_JoseAntonio_PastorRivera.pdf) · [text](ut04-aplicacion-de-la-inteligencia-artificial/clase-inversa/clase-inversa-ut4-ia_JoseAntonio_PastorRivera.md)
-- Status: prepared, not yet submitted to the virtual classroom (deadline Friday 11 December 2026, 23:59).
+
+---
+
+## Exam review
+
+| Material | File |
+| --- | --- |
+| Theory review for the UT02 and UT03 exam | [`repaso-examen-teoria-ut2-y-ut3.pdf`](repaso-examen-teoria-ut2-y-ut3.pdf) |
 
 ---
 
@@ -111,4 +138,4 @@ a) cloud levels; b) the main functions of the cloud (data processing, informatio
 
 | | Name | GitHub | Role |
 | --- | --- | --- | --- |
-| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Creator |
