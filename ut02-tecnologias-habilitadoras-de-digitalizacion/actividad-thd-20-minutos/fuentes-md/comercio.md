@@ -31,7 +31,7 @@ El segundo es la **previsión de la demanda**: calcular cuántos pares de cada t
 
 Vende más porque las ofertas dejan de ser a ciegas. Se quedan menos zapatillas sin vender en el almacén y faltan menos tallas de las que sí se piden. Y las campañas se pueden medir: si un descuento no ha traído a nadie, se ve.
 
-Hay algo que una tienda así no debería perder, que es el trato. La IA propone, pero el que atiende en la tienda es el que conoce al cliente de verdad. Mi idea es que el dependiente tenga la información en la pantalla, no que le sustituya una máquina.
+Lo que una tienda así no debería perder es el trato. La IA propone, pero el que atiende en la tienda es el que conoce al cliente de verdad. Mi idea es que el dependiente tenga la información en la pantalla, no que le sustituya una máquina.
 
 ## Y la sostenibilidad
 

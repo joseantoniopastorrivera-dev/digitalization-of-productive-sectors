@@ -22,7 +22,7 @@ Un dispositivo conectado en cada vehículo que manda la posición por GPS, el co
 
 ### IA: decidir las rutas
 
-Con los pedidos del día, las direcciones, el tráfico y las franjas horarias que han pedido los clientes, un sistema calcula el orden de reparto de cada furgoneta. Lo importante es que **recalcula durante el día**. Si hay un atasco en la A-2 o entra una recogida nueva, la ruta se reorganiza sola y le llega al móvil del repartidor.
+Con los pedidos del día, las direcciones, el tráfico y las franjas horarias que han pedido los clientes, un sistema calcula el orden de reparto de cada furgoneta. Y **recalcula durante el día**: si hay un atasco en la A-2 o entra una recogida nueva, la ruta se reorganiza sola y le llega al móvil del repartidor.
 
 Con los datos del motor, la IA también aprende a ver cuándo una furgoneta va a necesitar taller antes de que se quede tirada.
 
@@ -41,7 +41,7 @@ Para la empresa eso es menos gasto en combustible y más paquetes entregados por
 
 Cada kilómetro que no se hace es gasóleo que no se quema y CO₂ que no sale por el tubo de escape. En ciudad, además, es menos ruido y menos humo en las calles por donde pasa la furgoneta diez veces al día.
 
-Los datos sirven para algo más. Ahora mismo, si la empresa quisiera comprar furgonetas eléctricas, no sabría en qué rutas ponerlas. Con unos meses de datos se ve cuáles son cortas y urbanas, que son las que aguanta bien una batería, y se puede empezar por ahí sin jugársela.
+Ahora mismo, si la empresa quisiera comprar furgonetas eléctricas, no sabría en qué rutas ponerlas. Con unos meses de datos se ve cuáles son cortas y urbanas, que son las que aguanta bien una batería, y se puede empezar por ahí sin jugársela.
 
 ## Lo que habría que hablar con la plantilla
 
@@ -53,7 +53,7 @@ Pensé también en el reparto con drones. Para una empresa de doce furgonetas no
 
 **Entrega con hora elegida y seguimiento en directo.** El cliente recibe un enlace, ve en el mapa por dónde va su paquete y escoge una franja de una hora. Si le surge algo, la cambia o pide que lo dejen en un punto de recogida.
 
-Es el servicio que más me gusta porque no es solo un extra para el cliente. Ataca directamente el segundo problema de la lista: si hay alguien en casa, no hay segundo viaje.
+Es el servicio que más me gusta porque, además de ser un extra para el cliente, ataca directamente el segundo problema de la lista: si hay alguien en casa, no hay segundo viaje.
 
 ## Transparencia
 
